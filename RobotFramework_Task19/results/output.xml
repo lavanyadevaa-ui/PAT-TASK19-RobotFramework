@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.14.5 on win32)" generated="2026-12-18T14:31:51.396713" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Logout" source="C:\Users\HP\PycharmProjects\RobotFramework_Task19\tests\login_logout.robot">
+<test id="s1-t1" name="Verify Valid Login And Logout" line="7">
+<kw name="Open Browser And Navigate To Application" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-18T14:31:52.013925" level="INFO">Opening browser 'chrome' to base url 'https://robotsparebinindustries.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-18T14:31:52.013608" elapsed="5.013665"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.027774" elapsed="0.036943"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.065235" elapsed="0.070413"/>
+</kw>
+<doc>Opens the demo application in a browser.</doc>
+<status status="PASS" start="2026-12-18T14:31:52.012208" elapsed="5.123734"/>
+</kw>
+<kw name="Login With Valid Credentials" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.137483" elapsed="0.028654"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-18T14:31:57.167169" level="INFO">Typing text 'maria' into text field 'id:username'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${VALID_USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.166640" elapsed="0.144096"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-12-18T14:31:57.312038" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-12-18T14:31:57.366093" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${VALID_PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.311346" elapsed="0.125359"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-18T14:31:57.437683" level="INFO">Clicking button 'xpath://button[normalize-space()='Log in']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.437066" elapsed="0.124349"/>
+</kw>
+<doc>Enters the demo credentials and submits the login form.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.136682" elapsed="0.425033"/>
+</kw>
+<kw name="Verify Login Is Successful" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LANDING_FIRSTNAME}</arg>
+<arg>${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.563745" elapsed="0.437571"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-12-18T14:31:58.011968" level="INFO">Element 'id:firstname' is displayed.</msg>
+<arg>${LANDING_FIRSTNAME}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:31:58.001545" elapsed="0.010538"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGOUT_BUTTON}</arg>
+<arg>${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:31:58.012287" elapsed="0.013352"/>
+</kw>
+<doc>Confirms that the authenticated sales page is displayed.</doc>
+<status status="PASS" start="2026-12-18T14:31:57.562926" elapsed="0.462850"/>
+</kw>
+<kw name="Logout Of Application" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGOUT_BUTTON}</arg>
+<arg>${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:31:58.026495" elapsed="0.013732"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-18T14:31:58.040783" level="INFO">Clicking button 'xpath://button[normalize-space()='Log out']'.</msg>
+<arg>${LOGOUT_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-18T14:31:58.040459" elapsed="0.059459"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>${TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:31:58.100245" elapsed="2.098373"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-12-18T14:32:00.213195" level="INFO">Element 'xpath://button[normalize-space()='Log in']' is displayed.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-18T14:32:00.198875" elapsed="0.014445"/>
+</kw>
+<doc>Logs out and verifies the login form is visible again.</doc>
+<status status="PASS" start="2026-12-18T14:31:58.026166" elapsed="2.187278"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-12-18T14:32:00.213931" elapsed="2.372751"/>
+</kw>
+<doc>Open website, log in, verify landing page, and log out.</doc>
+<tag>login</tag>
+<tag>logout</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-12-18T14:31:52.011089" elapsed="10.576649"/>
+</test>
+<doc>Task 19: Verify successful login and logout at RobotSpareBin Industries.</doc>
+<status status="PASS" start="2026-12-18T14:31:51.400035" elapsed="11.190895"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">login</stat>
+<stat pass="1" fail="0" skip="0">logout</stat>
+<stat pass="1" fail="0" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat name="Login Logout" id="s1" pass="1" fail="0" skip="0">Login Logout</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
